@@ -1,0 +1,1 @@
+![Kolejność sprawdzania odległości](https://github.com/Kubvv/RumbleJungle/blob/master/OriginalImages/DistanceCheck.png)
