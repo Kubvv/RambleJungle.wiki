@@ -2,5 +2,5 @@
 * dzik
 * wąż
 * mięsożerna roślina
-* byk
+* minotaur
 * hydra
