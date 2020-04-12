@@ -12,9 +12,9 @@ Udało się? Wspaniale! Powiększ nieco dżunglę. Tym razem trochę się nachod
 
 ## Dżungla 6x6
 
-Czas na coś trudniejszego. Mieszka tu sześć [potworów](Potwory): ważki, dzik, wąż, mięsożerna roślina, byk i hydra.
+Czas na coś trudniejszego. Mieszka tu sześć [potworów](Potwory): ważki, dzik, wąż, mięsożerna roślina, minotaur i hydra.
 
-Gdy na swej drodze napotkasz potwora, musisz z nim walczyć, zadając ciosy wybraną [bronią](Uzbrojenie). Broń ma różną skuteczność, w zależności od potwora. Na ważki najlepsza jest pochodnia, bo opala im skrzydełka. Na dzika bardzo dobra jest włócznia, a na węża - maczeta. Roślinę ustrzelisz z łuku, a byka załatwisz siekierą bojową. W walce z hydrą najskuteczniejszy jest miecz - trzeba czymś ostrym poobcinać te wszystkie głowy! Jeżeli zabraknie Ci jakiejś broni (tylko noża możesz używać bez ograniczeń) użyj innej, jednak raczej nie strasz hydry pochodnią, bo w ten sposób nie wyrządzisz jej zbyt dużej krzywdy, a tylko ją zdenerwujesz. Siekiera bojowa na hydrę będzie dużo lepsza, niż pochodnia czy włócznia. Bądź oszczędny: gdy potworowi zostanie mało zdrowia, możesz go dobić nożem.
+Gdy na swej drodze napotkasz potwora, musisz z nim walczyć, zadając ciosy wybraną [bronią](Uzbrojenie). Broń ma różną skuteczność, w zależności od potwora. Na ważki najlepsza jest pochodnia, bo opala im skrzydełka. Na dzika bardzo dobra jest włócznia, a na węża - maczeta. Roślinę ustrzelisz z łuku, a minotaura załatwisz siekierą bojową. W walce z hydrą najskuteczniejszy jest miecz - trzeba czymś ostrym poobcinać te wszystkie głowy! Jeżeli zabraknie Ci jakiejś broni (tylko noża możesz używać bez ograniczeń) użyj innej, jednak raczej nie strasz hydry pochodnią, bo w ten sposób nie wyrządzisz jej zbyt dużej krzywdy, a tylko ją zdenerwujesz. Siekiera bojowa na hydrę będzie dużo lepsza, niż pochodnia czy włócznia. Bądź oszczędny: gdy potworowi zostanie mało zdrowia, możesz go dobić nożem.
 
 Potwór zawsze atakuje pierwszy i w zależności od swej siły zabiera Ci trochę zdrowia. Najsłabsze są ważki a najsilniejsza hydra.
 
