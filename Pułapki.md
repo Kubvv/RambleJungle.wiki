@@ -1,1 +1,3 @@
-To do...
+* tubylcy
+* ruchome piaski
+* wnyki
