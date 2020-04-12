@@ -1,4 +1,4 @@
 * drzewo
 * namiot
 * obóz
-* opuszczone miasto
+* zapomniane miasto
