@@ -22,7 +22,7 @@ Po wyczerpującej walce udaj się do [namiotu](Miejsca) na wypoczynek. Podleczys
 
 ## Dżungla 7x7
 
-Dżungla zawiera trzy skarby do znalezienia, ale jest w niej też trochę [pomocnych przedmiotów](Przydasie). Możesz natrafić na mapę - pokaże Ci ona lokalizację [najbliższego](Odległości) skarbu (żółte pole). Busola zdradzi Ci miejsce pobytu wszystkich potworów, które są w odległości dwóch lub jednego pola od niej (czerwone pole). Gdy znajdziesz lupę, możesz nią wycelować w dowolne pole, a dostaniesz wskazówkę, co kryje się pod tym polem i pod wszystkimi polami z nim sąsiadującymi (fioletowe pole wskazuje pomocny przedmiot).
+Dżungla zawiera trzy skarby do znalezienia, ale jest w niej też trochę [pomocnych przedmiotów](Przydasie). Możesz natrafić na [mapę](Przydasie) - pokaże Ci ona lokalizację [najbliższego](Odległości) skarbu (żółte pole). [Busola](Przydasie) zdradzi Ci miejsce pobytu wszystkich [potworów](Potwory), które są w odległości dwóch lub jednego pola od niej (czerwone pole). Gdy znajdziesz [lupę](Przydasie), możesz nią wycelować w dowolne pole, a dostaniesz wskazówkę, co kryje się pod tym polem i pod wszystkimi polami z nim sąsiadującymi (fioletowe pole wskazuje pomocny przedmiot).
 
 ## Dżungla 8x8
 
