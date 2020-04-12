@@ -1,1 +1,4 @@
-To do...
+* drzewo
+* namiot
+* obóz
+* opuszczone miasto
