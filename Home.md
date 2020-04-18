@@ -40,4 +40,4 @@ Pora na dżunglę dla prawdziwych twardzieli i twardzielek. Do zdobycia jest pi�
 
 # Dobrej zabawy!
 
-PS. Dżungli 50x50 nie udało mi się jeszcze przejść.
+PS. Dżungli 30x30 nie udało mi się jeszcze przejść.
