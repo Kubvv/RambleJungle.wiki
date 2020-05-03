@@ -1,10 +1,10 @@
 # Zagraj w RumbleJungle!
 
-<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/RumbleJungle/Images/DenseJungle.svg width=200>
-<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/RumbleJungle/Images/Treasure.svg width=50>
-<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/RumbleJungle/Images/Camp.svg width=150>
-<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/RumbleJungle/Images/Rambler.svg width=100>
-<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/RumbleJungle/Images/DenseJungle.svg width=200>
+<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/Images/DenseJungle.svg width=200>
+<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/Images/Treasure.svg width=50>
+<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/Images/Camp.svg width=150>
+<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/Images/Rambler.svg width=100>
+<img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/Images/DenseJungle.svg width=200>
 
 Wędruj po dżungli w poszukiwaniu skarbów, walcz z [potworami](Potwory), a gdy się zmęczysz, odpocznij w [obozowisku](Miejsca). Szukaj [przedmiotów](Przydasie), które pomogą Ci osiągnąć cel, ale nie naraź się przy tym [tubylcom](Pułapki), bo cię obrabują. Uważaj też na inne [pułapki](Pułapki) i najważniejsze: nie strać życia, bo masz je tylko jedno!
 
