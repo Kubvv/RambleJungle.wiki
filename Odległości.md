@@ -1,6 +1,6 @@
 Mapa pokazuje lokalizację najbliższego skarbu, a talizman - najbliższej hydry. Warto wiedzieć, w jaki sposób znajdowane jest to miejsce. Czasem ta wiedza może ocalić życie!
  
-![Kolejność sprawdzania odległości](https://github.com/Kubvv/RumbleJungle/blob/master/OriginalImages/DistanceCheck.png)
+![Kolejność sprawdzania odległości](https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/Images/DistanceCheck.png)
 
 Poszukiwania rozpoczynają się od pól należących do kwadratu otaczającego punkt 0 (mapę lub talizman). Sprawdzane kwadraty stopniowo się powiększają, aż w końcu albo znajdowane jest co trzeba, albo kończy się dżungla. Na rysunku powyżej, kwadraty oznaczone są odcieniami koloru czerwonego: im jaśniejszy odcień, tym później sprawdzany jest kwadrat.
 
