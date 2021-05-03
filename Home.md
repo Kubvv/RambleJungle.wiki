@@ -40,4 +40,4 @@ Pora na dżunglę dla prawdziwych twardzieli i twardzielek. Do zdobycia jest pi�
 
 # Dobrej zabawy!
 
-PS. Dżungli 30x30 nie udało mi się jeszcze przejść.
+PS. Dżungli 30x30 w pelerynie [SuperRamblera](SuperRambler) nie udało mi się jeszcze przejść.
