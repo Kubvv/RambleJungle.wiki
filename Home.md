@@ -1,4 +1,4 @@
-# Zagraj w RumbleJungle!
+# Zagraj w RambleJungle!
 
 <img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/Images/DenseJungle.svg width=200>
 <img src=https://github.com/Kubvv/RumbleJungle/blob/master/RumbleJungle/Images/Treasure.svg width=50>
